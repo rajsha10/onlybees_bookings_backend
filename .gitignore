@@ -8,12 +8,12 @@ build/
 *.tsbuildinfo
 
 # Environment variables (CRITICAL: Never commit your secrets)
-.env
-.env.test
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+# .env
+# .env.test
+# .env.local
+# .env.development.local
+# .env.test.local
+# .env.production.local
 
 # Logs
 npm-debug.log*
